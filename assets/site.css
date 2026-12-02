@@ -423,3 +423,13 @@ hr.rule { border: none; border-top: var(--rule); margin-block: 2.5rem; }
   .work-go { transition: transform 0.18s ease, color 0.18s ease; }
   .work-item:hover .work-go { transform: translateX(0.3rem); }
 }
+
+/* Portfolio hero: one primary action and readable evidence. The instrument remains the focal point. */
+.hero-context{display:block;color:var(--muted);font: .8rem/1.55 var(--mono);margin-bottom:1rem}
+.hero .hero-actions{display:flex;align-items:flex-start;flex-direction:column;gap:12px;margin-top:24px}
+.hero-cta{display:inline-flex;gap:12px;align-items:center;min-height:44px;padding:10px 16px;border:1px solid var(--accent);border-radius:3px;background:var(--accent);color:var(--ink);font-weight:650;text-decoration:none;font-size:.92rem}
+.hero-cta:hover{background:var(--text);border-color:var(--text);color:var(--ink)}
+.hero-proof{color:var(--muted);font:.78rem/1.65 var(--mono);max-width:45ch}
+.hero .instrument .cite{font-size:.76rem;color:var(--muted)}
+.hero .readout .k{font-size:.7rem;color:var(--muted);letter-spacing:.045em}
+@media(max-width:46rem){.hero .hero-actions{margin-top:20px}.hero .hero-sub{line-height:1.55}.hero .instrument{padding-inline:1rem}.hero .instrument .cite{font-size:.73rem}}
