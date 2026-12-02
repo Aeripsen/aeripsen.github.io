@@ -7,3 +7,7 @@ Open `interactions.html` via a local static server (`python3 -m http.server 8000
 ### Adoption
 
 Keep the portfolio's existing evidence-first home page and reject knob. Use the optional lab to review each effect. Reuse clip-path reveals for IMIC architecture/gallery photos (preserve bilingual content, prayer/donation controls and the deployment runbook), cylinder or product flips for a catalogue, and the research flythrough for approved public BCCC material. True fluid simulation, production GLB models, and GPU particles can be added later if needed after device testing. Do not deploy from the preview branch until reviewed.
+
+### Verification
+
+Run `node --check assets/interactions.js` (if Node is available), serve the site locally, select each of the ten studies, try each control and inspect the browser console. At a 390px viewport, repeat with reduced motion and check for horizontal overflow. Switch between studies and confirm the current URL hash, selection and descriptions track the study. The existing portfolio instrument and content are unchanged. Animation loops stop when an interaction settles, when the scene is out of view, or when the document is hidden.
