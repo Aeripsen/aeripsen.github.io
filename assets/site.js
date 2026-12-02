@@ -12,7 +12,7 @@
     ["ledgersentry.html", "ledgersentry"],
     ["imic.html", "imammahdi.ca"],
     ["method.html", "method"],
-    ["interactions.html", "interactive lab"]
+    ["interactions.html", "demos"]
   ];
 
   var here = (location.pathname.split("/").pop() || "index.html").toLowerCase();

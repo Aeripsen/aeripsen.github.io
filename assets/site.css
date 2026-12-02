@@ -433,3 +433,6 @@ hr.rule { border: none; border-top: var(--rule); margin-block: 2.5rem; }
 .hero .instrument .cite{font-size:.76rem;color:var(--muted)}
 .hero .readout .k{font-size:.7rem;color:var(--muted);letter-spacing:.045em}
 @media(max-width:46rem){.hero .hero-actions{margin-top:20px}.hero .hero-sub{line-height:1.55}.hero .instrument{padding-inline:1rem}.hero .instrument .cite{font-size:.73rem}}
+
+.hero h1{font-size:clamp(2rem,4vw,2.8rem);line-height:1.12}
+@media(max-width:46rem){.site-nav{gap:.45rem .75rem}.site-nav a{padding:.3rem 0;min-height:32px}}

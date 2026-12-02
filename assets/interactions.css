@@ -76,3 +76,10 @@
 @media(prefers-reduced-motion:reduce){.ix *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 .ix .ix-genie a { color:var(--ix-blue); }
+
+/* Shorter introduction keeps the actual experiments above the fold. */
+.ix .ix-intro{padding-block:clamp(1.75rem,4vw,3rem) 1.5rem}
+.ix .ix-intro h1{font-size:clamp(2.1rem,5vw,3.6rem);letter-spacing:-.045em;margin:.65rem 0 1rem}
+.ix .ix-intro .lede{max-width:70ch;margin-bottom:1rem;font-size:clamp(1rem,1.7vw,1.13rem)}
+.ix .ix-index>.eyebrow,.ix .ix-panel-head .eyebrow,.ix .ix-details .eyebrow{color:var(--muted);font-size:.75rem;letter-spacing:.08em}
+@media(max-width:760px){.ix .ix-workbench{padding-block:1rem 2rem}.ix .ix-index ol{display:flex;gap:.5rem;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.3rem;border-top:0;overscroll-behavior-inline:contain}.ix .ix-index li{flex:0 0 10rem;scroll-snap-align:start;border:var(--rule);border-radius:3px}.ix .ix-index a{height:100%;border:0;padding:.5rem;min-height:52px;align-items:center}.ix .ix-meta{font-size:.68rem;gap:.35rem .75rem}.ix .ix-intro h1{font-size:clamp(1.9rem,7vw,2.6rem)}.ix .ix-intro{padding-block:1.25rem 1rem}.ix .ix-panel{padding:.8rem}}
