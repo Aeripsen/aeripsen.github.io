@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive lab | Sepehr Jafari</title>
+<meta name="description" content="Ten interactive web experiments exploring networks, models, research and creative coding. Illustrative, not live testbed data.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/interactions.css">
+</head>
+<body>
+<main id="main" class="ix">
+  <section class="ix-intro">
+    <div class="wrap">
+      <a class="backlink" href="index.html">← index</a>
+      <span class="eyebrow">Field notes / interactive systems / 01</span>
+      <h1>Make the invisible<br><em>inspectable.</em></h1>
+      <p class="lede">Ten interaction experiments for explaining how networks, models and collaborative software work. Move, drag, scroll or use the controls. All visuals are illustrative; they do not expose lab traffic, device identities or unpublished results.</p>
+      <div class="ix-meta"><span>10 studies</span><span>Client-side rendering</span><span>No telemetry</span><span>Keyboard &amp; reduced motion</span></div>
+    </div>
+  </section>
+  <section class="ix-workbench">
+    <div class="wrap ix-grid">
+      <nav class="ix-index" aria-label="Interaction studies">
+        <span class="eyebrow">Choose an experiment</span>
+        <ol>
+          <li><a href="#liquid" data-ix="liquid">01 <span>Liquid cursor reveal</span></a></li>
+          <li><a href="#flythrough" data-ix="flythrough">02 <span>3D page flythrough</span></a></li>
+          <li><a href="#momentum" data-ix="momentum">03 <span>Object click momentum</span></a></li>
+          <li><a href="#particles" data-ix="particles">04 <span>Particle disintegration</span></a></li>
+          <li><a href="#genie" data-ix="genie">05 <span>Genie scroll</span></a></li>
+          <li><a href="#flip" data-ix="flip">06 <span>3D product flip</span></a></li>
+          <li><a href="#tunnel" data-ix="tunnel">07 <span>Hyperspace tunnel</span></a></li>
+          <li><a href="#clip" data-ix="clip">08 <span>Clip-path reveal</span></a></li>
+          <li><a href="#carousel" data-ix="carousel">09 <span>Cylinder carousel</span></a></li>
+          <li><a href="#agents" data-ix="agents">10 <span>Agentic build</span></a></li>
+        </ol>
+      </nav>
+      <article class="ix-panel" aria-labelledby="ix-title">
+        <div class="ix-panel-head">
+          <div><span class="eyebrow" id="ix-number">Study 01 / 10</span><h2 id="ix-title">Liquid cursor reveal</h2></div>
+          <button type="button" id="ix-motion" aria-pressed="false">Pause motion</button>
+        </div>
+        <p id="ix-description">Reveal the network underneath a schematic smart home.</p>
+        <div id="ix-stage" class="ix-stage" aria-label="Interactive demonstration">
+          <div class="ix-fallback"><strong>Network interaction studies</strong><p>Enable JavaScript to run the experiments. The regular portfolio remains available.</p><a href="ids.html">Read the IoT research page</a></div>
+        </div>
+        <div id="ix-controls" class="ix-controls" aria-label="Experiment controls"></div>
+        <p id="ix-status" class="ix-status" role="status" aria-live="polite"></p>
+        <div class="ix-details"><div><span class="eyebrow">Technique</span><p id="ix-technique">Canvas mask and pointer trails.</p></div><div><span class="eyebrow">Applied to</span><p id="ix-use">A public, conceptual IoT network explanation.</p></div></div>
+      </article>
+    </div>
+  </section>
+  <section class="tight">
+    <div class="wrap cols">
+      <div class="col-head"><span class="eyebrow">The underlying work</span></div>
+      <div>
+        <p class="lede">The interface is not the evidence. The research, published measurements and project explanations remain separate from these experiments.</p>
+        <div class="proj-links"><a href="research.html">Published research ↗</a><a href="ids.html">IoT intrusion detection ↗</a><a href="flowsentry.html">FlowSentry ↗</a><a href="method.html">Research workflow ↗</a><a href="imic.html">Community web work ↗</a></div>
+        <p class="cite">Interaction inspiration: Charles Liu's ten website effects and the referenced creative studios. Original implementations adapted for this portfolio; no source code or artwork copied.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+<script src="assets/interactions.js" defer></script>
+</body>
+</html>

@@ -11,7 +11,8 @@
     ["flowsentry.html", "flowsentry"],
     ["ledgersentry.html", "ledgersentry"],
     ["imic.html", "imammahdi.ca"],
-    ["method.html", "method"]
+    ["method.html", "method"],
+    ["interactions.html", "interactive lab"]
   ];
 
   var here = (location.pathname.split("/").pop() || "index.html").toLowerCase();
