@@ -181,7 +181,37 @@
     <h2 style="margin-bottom:1.75rem">Four projects and one scoreboard, in the order I would
     defend them.</h2>
 
-    <div class="work">
+    <div class="work-split">
+    <div class="drum" aria-hidden="true">
+      <div class="drum-view">
+        <div class="drum-wheel">
+          <div class="drum-face face-scale">
+            <i></i>
+            <p>UDP-RAW, 621,177 flows</p>
+            <p class="dim">UDP-GAME, 166 flows, the rose dot at the same scale</p>
+          </div>
+          <div class="drum-face face-photo">
+            <img src="assets/img/imic-sky.webp" width="704" height="440" alt="" loading="lazy" decoding="async">
+          </div>
+          <div class="drum-face face-bars">
+            <p>My two stage design</p><i></i>
+            <p>A plain 60 tree forest</p><i></i>
+            <p class="dim">Time to score one flow, shorter is better</p>
+          </div>
+          <div class="drum-face face-interval">
+            <p>PR-AUC 0.728, 95% interval</p>
+            <div><i></i><b></b><span>0.62</span><span>0.82</span></div>
+            <p class="dim">75 fraud cases in the test fold</p>
+          </div>
+          <div class="drum-face face-link">
+            <p>ctftime.org/team/280084</p>
+            <p class="dim">A scoreboard someone else keeps</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work" id="work-list">
       <a class="work-item" href="research.html">
         <span class="work-year">2025/26</span>
         <span>
@@ -233,6 +263,7 @@
         </span>
         <span class="work-go">ctftime.org &#8599;</span>
       </a>
+    </div>
     </div>
   </div>
 </section>
@@ -329,5 +360,6 @@ and the control runs said so.</span>
 
 <script src="assets/site.js"></script>
 <script src="assets/instrument.js"></script>
+<script src="assets/drum.js"></script>
 </body>
 </html>
