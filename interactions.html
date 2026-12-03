@@ -2,66 +2,80 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Interactive lab | Sepehr Jafari</title>
-<meta name="description" content="Ten interactive web experiments exploring networks, models, research and creative coding. Illustrative, not live testbed data.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten web effects, each with a job | Sepehr Jafari</title>
+<meta name="description" content="Ten well known web effects rebuilt in plain canvas and CSS, each one showing a measurement or a project already published on this site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23080d14'/%3E%3Crect x='2' y='3' width='4' height='4' fill='%2363d3ff'/%3E%3Crect x='7' y='3' width='4' height='4' fill='%2363d3ff'/%3E%3Crect x='12' y='3' width='2' height='4' fill='%23ff6b81'/%3E%3Crect x='2' y='9' width='4' height='4' fill='%2363d3ff'/%3E%3Crect x='7' y='9' width='7' height='4' fill='%23f0a848'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/interactions.css">
 </head>
 <body>
 <main id="main" class="ix">
-  <section class="ix-intro">
-    <div class="wrap">
-      <a class="backlink" href="index.html">← index</a>
-      <h1>Interactive <em>research demos.</em></h1>
-      <p class="lede">Explore networks, models and software workflows through ten visual experiments. All scenes are illustrative, not live or unpublished research data.</p>
-      <div class="ix-meta"><span>10 studies</span><span>Client-side rendering</span><span>No telemetry</span><span>Keyboard &amp; reduced motion</span></div>
-    </div>
-  </section>
-  <section class="ix-workbench">
-    <div class="wrap ix-grid">
-      <nav class="ix-index" aria-label="Interaction studies">
-        <span class="eyebrow">Choose an experiment</span>
-        <ol>
-          <li><a href="#liquid" data-ix="liquid">01 <span>Liquid cursor reveal</span></a></li>
-          <li><a href="#flythrough" data-ix="flythrough">02 <span>3D page flythrough</span></a></li>
-          <li><a href="#momentum" data-ix="momentum">03 <span>Object click momentum</span></a></li>
-          <li><a href="#particles" data-ix="particles">04 <span>Particle disintegration</span></a></li>
-          <li><a href="#genie" data-ix="genie">05 <span>Genie scroll</span></a></li>
-          <li><a href="#flip" data-ix="flip">06 <span>3D product flip</span></a></li>
-          <li><a href="#tunnel" data-ix="tunnel">07 <span>Hyperspace tunnel</span></a></li>
-          <li><a href="#clip" data-ix="clip">08 <span>Clip-path reveal</span></a></li>
-          <li><a href="#carousel" data-ix="carousel">09 <span>Cylinder carousel</span></a></li>
-          <li><a href="#agents" data-ix="agents">10 <span>Agentic build</span></a></li>
-        </ol>
-      </nav>
-      <article class="ix-panel" aria-labelledby="ix-title">
-        <div class="ix-panel-head">
-          <div><span class="eyebrow" id="ix-number">Study 01 / 10</span><h2 id="ix-title">Liquid cursor reveal</h2></div>
-          <button type="button" id="ix-motion" aria-pressed="false">Pause motion</button>
-        </div>
-        <p id="ix-description">Reveal the network underneath a schematic smart home.</p>
-        <div id="ix-stage" class="ix-stage" aria-label="Interactive demonstration">
-          <div class="ix-fallback"><strong>Network interaction studies</strong><p>Enable JavaScript to run the experiments. The regular portfolio remains available.</p><a href="ids.html">Read the IoT research page</a></div>
-        </div>
-        <div id="ix-controls" class="ix-controls" aria-label="Experiment controls"></div>
-        <p id="ix-status" class="ix-status" role="status" aria-live="polite"></p>
-        <div class="ix-details"><div><span class="eyebrow">Technique</span><p id="ix-technique">Canvas mask and pointer trails.</p></div><div><span class="eyebrow">Applied to</span><p id="ix-use">A public, conceptual IoT network explanation.</p></div></div>
-      </article>
-    </div>
-  </section>
-  <section class="tight">
-    <div class="wrap cols">
-      <div class="col-head"><span class="eyebrow">The underlying work</span></div>
-      <div>
-        <p class="lede">The interface is not the evidence. The research, published measurements and project explanations remain separate from these experiments.</p>
-        <div class="proj-links"><a href="research.html">Published research ↗</a><a href="ids.html">IoT intrusion detection ↗</a><a href="flowsentry.html">FlowSentry ↗</a><a href="method.html">Research workflow ↗</a><a href="imic.html">Community web work ↗</a></div>
-        <p class="cite">Interaction inspiration: Charles Liu's ten website effects and the referenced creative studios. Original implementations adapted for this portfolio; no source code or artwork copied.</p>
+
+<section class="ix-intro">
+  <div class="wrap">
+    <h1>Ten web effects, each with a job</h1>
+    <p class="lede">
+      Ten effects from a design reel, rebuilt in plain canvas and CSS. Each one shows something from
+      this site: a measured curve, a class count, a benchmark I lost. None of it is live traffic.
+    </p>
+  </div>
+</section>
+
+<section class="ix-workbench">
+  <div class="wrap ix-grid">
+    <nav class="ix-index" aria-label="Effects">
+      <ol>
+        <li><a href="#liquid" data-ix="liquid">Liquid cursor reveal</a></li>
+        <li><a href="#flythrough" data-ix="flythrough">3D page flythrough</a></li>
+        <li><a href="#momentum" data-ix="momentum">Object click momentum</a></li>
+        <li><a href="#particles" data-ix="particles">Particle disintegration</a></li>
+        <li><a href="#genie" data-ix="genie">Genie scroll</a></li>
+        <li><a href="#flip" data-ix="flip">3D product flip</a></li>
+        <li><a href="#tunnel" data-ix="tunnel">Hyperspace tunnel</a></li>
+        <li><a href="#clip" data-ix="clip">Clip-path reveal</a></li>
+        <li><a href="#carousel" data-ix="carousel">Cylinder carousel</a></li>
+        <li><a href="#agents" data-ix="agents">Agentic build</a></li>
+      </ol>
+    </nav>
+
+    <article class="ix-panel" aria-labelledby="ix-title">
+      <div class="ix-panel-head">
+        <h2 id="ix-title">Liquid cursor reveal</h2>
+        <button type="button" id="ix-motion">Turn motion off</button>
       </div>
+      <p id="ix-description">Every flow gets an answer. Wipe to see which answers were wrong.</p>
+      <div id="ix-stage" class="ix-stage">
+        <p class="ix-fallback">These effects need JavaScript. The numbers behind them are all on the
+          <a href="research.html">research</a> and <a href="flowsentry.html">FlowSentry</a> pages.</p>
+      </div>
+      <div id="ix-controls" class="ix-controls" role="group" aria-label="Controls for this effect"></div>
+      <p id="ix-status" class="ix-status" role="status"></p>
+      <p id="ix-technique" class="ix-how"></p>
+      <p id="ix-use" class="cite"></p>
+    </article>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap cols">
+    <div class="col-head"><h2>What they stand on</h2></div>
+    <div>
+      <p>
+        The numbers come from <a href="research.html">the SECRYPT 2026 paper and its dataset</a> and
+        from <a href="flowsentry.html">FlowSentry</a>, where each one is printed next to its source file.
+        The agent cartoon follows the rules on <a href="method.html">the method page</a>, and the sky
+        pictures are from <a href="imic.html">imammahdi.ca</a>.
+      </p>
+      <p>
+        The idea for the ten came from a design reel. No code or artwork was taken from it.
+      </p>
     </div>
-  </section>
+  </div>
+</section>
+
 </main>
 <script src="assets/site.js"></script>
-<script src="assets/interactions.js" defer></script>
+<script src="assets/interactions.js"></script>
 </body>
 </html>
