@@ -60,7 +60,7 @@
   ];
 
   const PAGES = [
-    ["UDP and QUIC detection", "The SECRYPT 2026 paper, first author", "research.html"],
+    ["UDP and QUIC detection", "The SECRYPT 2026 paper", "research.html"],
     ["FlowSentry", "The paper's design as a service, and the benchmark it lost", "flowsentry.html"],
     ["LedgerSentry", "Card fraud, with the review queue priced", "ledgersentry.html"],
     ["imammahdi.ca", "A bilingual charity site with a real sky", "imic.html"],
