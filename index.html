@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<noscript><p style="padding:1rem;font-family:monospace"><a href="index.html">home</a> · <a href="research.html">research</a> · <a href="ids.html">iot ids</a> · <a href="flowsentry.html">flowsentry</a> · <a href="ledgersentry.html">ledgersentry</a> · <a href="imic.html">imammahdi.ca</a> · <a href="method.html">method</a></p></noscript>
+<noscript><p style="padding:1rem;font-family:monospace"><a href="index.html">home</a> · <a href="research.html">research</a> · <a href="flowsentry.html">flowsentry</a> · <a href="ledgersentry.html">ledgersentry</a> · <a href="imic.html">imammahdi.ca</a> · <a href="method.html">method</a></p></noscript>
 
 <main id="main">
 
@@ -20,18 +20,16 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow" data-reveal="1">Toronto</span>
-      <h1 data-reveal="2">I build detectors that know when to <em>abstain</em>.</h1>
+      <span class="hero-context" data-reveal="1">Network security &amp; machine learning · Toronto</span>
+      <h1 data-reveal="2">Intrusion detection that knows when to <em>abstain</em>.</h1>
       <p class="hero-sub" data-reveal="3">
-        First author of a published SECRYPT 2026 paper on UDP and QUIC intrusion detection, with
-        the 1.22 million flow dataset published behind it. Math and statistics at the University of
-        Toronto, research assistant in network security, now architecting one detector that spans
-        four wireless protocols at once.
+        I study math and statistics at the University of Toronto and work as a research
+        assistant in network security. My published paper covers UDP and QUIC attacks, with a
+        public dataset of 1.22 million flows. The current work extends to four wireless protocols.
       </p>
-      <div class="hero-meta" data-reveal="4">
-        <span class="tag tag-paper">SECRYPT 2026, first author</span>
-        <span class="tag tag-live">2 public detectors shipped</span>
-        <span class="tag tag-build">4 protocol IoT IDS in progress</span>
+      <div class="hero-meta hero-actions" data-reveal="4">
+        <a class="hero-cta" href="research.html">Read the research</a>
+        <span class="hero-proof">SECRYPT 2026, first author. Two public detectors, with the code.</span>
       </div>
     </div>
 
@@ -102,8 +100,8 @@
       </p>
       <p>
         That is the contribution of my SECRYPT paper, and it is the spine of everything on this
-        site: a network intrusion detector, a card fraud detector, and the four protocol IoT system
-        I am building now all expose the same control. The interesting engineering is not the model.
+        site: a network intrusion detector and a card fraud detector
+        both expose the same control. The interesting engineering is not the model.
         It is knowing which flows you are allowed to be confident about, and proving it on a split
         that cannot leak.
       </p>
@@ -130,7 +128,7 @@
       </div>
       <div>
         <span class="num">1.22M</span>
-        <span class="lbl">Labelled UDP and QUIC flows in the public dataset behind my first authored
+        <span class="lbl">Labelled UDP and QUIC flows in the public dataset behind my
         SECRYPT 2026 paper.</span>
         <span class="cite">BCCC-UDP-QUIC-IDS-2025, published by the lab, CC BY 4.0</span>
       </div>
@@ -180,29 +178,48 @@
 <section>
   <div class="wrap">
     <span class="eyebrow">Work</span>
-    <h2 style="margin-bottom:1.75rem">Five projects and one scoreboard, in the order I would
+    <h2 style="margin-bottom:1.75rem">Four projects and one scoreboard, in the order I would
     defend them.</h2>
 
-    <div class="work">
+    <div class="work-split">
+    <div class="drum" aria-hidden="true">
+      <div class="drum-view">
+        <div class="drum-wheel">
+          <div class="drum-face face-scale">
+            <i></i>
+            <p>UDP-RAW, 621,177 flows</p>
+            <p class="dim">UDP-GAME, 166 flows, the rose dot at the same scale</p>
+          </div>
+          <div class="drum-face face-photo">
+            <img src="assets/img/imic-sky.webp" width="704" height="440" alt="" loading="lazy" decoding="async">
+          </div>
+          <div class="drum-face face-bars">
+            <p>My two stage design</p><i></i>
+            <p>A plain 60 tree forest</p><i></i>
+            <p class="dim">Time to score one flow, shorter is better</p>
+          </div>
+          <div class="drum-face face-interval">
+            <p>PR-AUC 0.728, 95% interval</p>
+            <div><i></i><b></b><span>0.62</span><span>0.82</span></div>
+            <p class="dim">75 fraud cases in the test fold</p>
+          </div>
+          <div class="drum-face face-link">
+            <p>ctftime.org/team/280084</p>
+            <p class="dim">A scoreboard someone else keeps</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="work" id="work-list">
       <a class="work-item" href="research.html">
         <span class="work-year">2025/26</span>
         <span>
           <span class="work-title">Hierarchical UDP and QUIC intrusion detection</span>
-          <span class="work-desc">First authored, published in the SECRYPT 2026 proceedings. A two stage detector with
+          <span class="work-desc">Published in the SECRYPT 2026 proceedings. A two stage detector with
           a reject option, and a new 1.22 million flow labelled dataset the lab released publicly.</span>
         </span>
         <span class="work-go">paper, dataset, analyzers</span>
-      </a>
-
-      <a class="work-item" href="ids.html">
-        <span class="work-year">2026, live</span>
-        <span>
-          <span class="work-title">Four protocol IoT intrusion detection</span>
-          <span class="work-desc">One detector across BLE, Zigbee, Z-Wave and Wi-Fi, built to catch
-          the well formed command no human asked for. Real devices on a live testbed; being
-          architected now, not shipped.</span>
-        </span>
-        <span class="work-go">design and testbed</span>
       </a>
 
       <a class="work-item" href="imic.html">
@@ -246,6 +263,7 @@
         </span>
         <span class="work-go">ctftime.org &#8599;</span>
       </a>
+    </div>
     </div>
   </div>
 </section>
@@ -342,5 +360,6 @@ and the control runs said so.</span>
 
 <script src="assets/site.js"></script>
 <script src="assets/instrument.js"></script>
+<script src="assets/drum.js"></script>
 </body>
 </html>
